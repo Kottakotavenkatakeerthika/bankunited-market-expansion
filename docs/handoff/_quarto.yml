@@ -4,7 +4,7 @@ project:
 
 book:
   title: "BankUnited Market Expansion - Technical & Sponsor Handoff"
-  subtitle: "Scoring v0.5, data-v0.7"
+  subtitle: "Final release integrated-v1.0 (commit cad2afe): scoring v0.5, data-v0.7, dashboard v1.0"
   author: "BankUnited Practicum Team"
   date: today
   chapters:
@@ -22,6 +22,9 @@ book:
     - limitations-and-gaps.qmd
     - governance.qmd
     - acceptance.qmd
+
+filters:
+  - dictionary-widths.lua
 
 format:
   html:
