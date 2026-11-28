@@ -2,21 +2,22 @@
 title: "Evidence and repository audit"
 ---
 
-> **Document status:** Updated for the November 27 code freeze (scoring v0.5, data-v0.7, dashboard v1.0); historical repository comparisons retained.
+> **Document status:** Updated for the final release, integrated-v1.0 (scoring v0.5, data-v0.7, dashboard v1.0); historical repository comparisons retained.
 
-## BankUnited TR-03 repository audit — updated 2026-11-27
+## BankUnited TR-03 repository audit — updated 2026-11-28
 
 ## Conclusion
 
-**Release published; final handoff acceptance pending.** The final tagged release follows the November 27 code freeze. The data-v0.7 release adds two QCEW industry tables while leaving every other table byte-identical to the prior release. The new tables are not used by the scoring process, so no score changes resulted.
+**Release published; final handoff acceptance pending.** The final release, `integrated-v1.0`, was tagged on commit `cad2afe` after the November 27 code freeze and published as the Latest release. The data-v0.7 release adds two QCEW industry tables while leaving every other table byte-identical to the prior release. The new tables are not used by the scoring process, so no score changes resulted.
 
 ## Current release evidence
 
-- **Release:** `data-v0.7`, published November 23, 2026.
-- **Release commit:** `4597975`, where the `data-v0.7` tag points (the PR #134 merge on main).
+- **Final release:** `integrated-v1.0` on commit `cad2afe4afee21410dc930e61ff80e5fa7ddef2c`, tagged and published November 27, 2026. A fresh clone of the tag passes 320 tests and the data checks (198 passed, 0 failed, 18 warnings) and reproduces every score file.
+- **Data release:** `data-v0.7`, published November 23, 2026.
+- **Data release commit:** `4597975`, where the `data-v0.7` tag points (the PR #134 merge on main).
 - **New tables:** `msa_industry_year` (121,744 rows) and `us_industry_year` (320 rows), containing BLS QCEW industry data for 2015–2024.
 - **Data checks:** **198 passed, 0 failed, 18 warnings**, as reported for data-v0.7.
-- **Automated tests:** **313 tests**, as reported by the team.
+- **Automated tests:** **313 tests** at data-v0.7; **320** at the final release (pull request 148 added 7).
 - **Scoring impact:** No score changes; the scoring process does not read the two newly added industry tables.
 - **Documentation updates:** The data dictionary traces Atlanta's 0.1% gap to FRED and notes that FDIC revises historical quarters.
 - **Scoring:** scoring v0.5 (pull request 140): Charlotte #18 of 190 (88.8).
@@ -34,7 +35,7 @@ title: "Evidence and repository audit"
 
 1. Raw inputs: the runbook documents the downloads, including the 30 FFIEC CRA files fetched through a browser; independent rebuild evidence is in the validation chapter.
 2. BLS suppresses some county-level data. Metro employment and wage totals may therefore be understated. The `bls_qcew_private_counties_suppressed_count` field identifies affected metros.
-3. This book is integrated and renders to HTML and PDF; what remains is the release tag after the freeze and sponsor acceptance.
+3. This book is integrated and renders to HTML and PDF, and the release is tagged (`integrated-v1.0`); what remains is sponsor acceptance.
 4. BankUnited downloads the final tagged release; InfoSec review in progress. The tag and its commit identify the delivered release.
 
 ## Acceptance standard
@@ -43,8 +44,8 @@ Data, ML and dashboard leads provide implementation evidence, normal and excepti
 
 ## Release reference
 
-- **Release:** `data-v0.7`
-- **Release commit:** `4597975` (tag `data-v0.7`)
+- **Release:** `integrated-v1.0` (data release `data-v0.7`)
+- **Release commit:** `cad2afe4afee21410dc930e61ff80e5fa7ddef2c` (tag `integrated-v1.0`)
 - **Data checks:** 198 passed, 0 failed, 18 warnings
-- **Automated tests:** 313 tests
-- **Release URL:** https://github.com/Kottakotavenkatakeerthika/bankunited-market-expansion/releases/tag/data-v0.7
+- **Automated tests:** 320 passed
+- **Release URL:** https://github.com/Kottakotavenkatakeerthika/bankunited-market-expansion/releases/tag/integrated-v1.0

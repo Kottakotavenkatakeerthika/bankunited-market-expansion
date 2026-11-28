@@ -4,6 +4,22 @@ title: "Release validation and clean-clone evidence"
 
 ## Current release
 
+### Final release: integrated-v1.0
+
+| Frozen-release evidence | Result |
+|---|---|
+| Tag | `integrated-v1.0`, published November 27, 2026 as the Latest release |
+| Commit | `cad2afe4afee21410dc930e61ff80e5fa7ddef2c` (main, with pull request 151) |
+| Automated tests | 320 passed |
+| Data checks | 198 passed, 0 failed, 18 warnings |
+| Scores | `python -m src.scoring.run` reproduces every committed score file; only the run dates in the 17 `*_run.json` files change |
+| Sensitivity | `python -m src.pillar_sensitivity` reproduces `outputs/sensitivity/pillar_metric_sensitivity.csv` byte for byte |
+| Charlotte | #18 of 190 (88.82, displayed as 88.8) |
+
+Source: Austin Edwards, a fresh clone of the tag with the pinned packages (Python 3.13) on November 27, rerun on another fresh clone on November 28 with the same results. Bhavana Vasireddy checked the tag on November 27: it matches main, it has the v1.0 dashboard (13 pages), and Charlotte is #18 of 190 (88.8). Dashboard v1.0 was exported to PDF from the tag (all 13 pages) for the handoff package. The separate clean-machine check planned with the export and tag was not reported; the fresh-clone run covers the code side of it.
+
+### Scoring v0.5 validation (November 24–25)
+
 The current dashboard version is v1.0. Charlotte ranks 15th–18th across strategy scenarios. The final scoring v0.5 metric sensitivity analysis retains 23–25 of the original top 25 markets (Matt D’Allaird, final figures communicated November 25). Dashboard v1.0 passed its user test on November 26 (see Pre-freeze checks below); the historical dashboard tests further down do not apply to v1.0.
 
 Scoring v0.5 with data-v0.7 ranks Charlotte #18 of 190 (88.82; displayed as 88.8). The scoring configuration and saved outputs reflect PR #140. The scoring run uses an industry filter minimum of 0 and exports both raw share and percentile.
@@ -28,7 +44,7 @@ On November 25, Sonia G. Chavelas Gonzalez reported comparing the embedded data 
 
 ## Pre-freeze checks (November 26–27)
 
-These checks ran before the November 27 code freeze. The frozen-release validation (the clean-machine check and the tests and checks on the release tag) runs after the freeze and is reported separately.
+These checks ran before the November 27 code freeze. The frozen-release validation (the tests and checks on the release tag) is under Current release above.
 
 ### Dashboard v1.0 user test (T69 section 1c)
 

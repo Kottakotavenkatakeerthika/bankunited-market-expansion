@@ -10,10 +10,10 @@ title: "Open gaps and known limitations"
 - **Dashboard file name and refresh:** dashboard v1.0 and its README (pull requests 141 and 143); the runbook covers rebuilding the scores and the dashboard.
 - **Scenario outputs:** rerunning the scoring reproduces every committed scenario file (validation chapter).
 - **Empty placeholder files (T76 gap 8):** removed November 25 (pull request 142).
+- **Final release:** `integrated-v1.0`, tagged on `cad2afe` and published November 27; a fresh clone of the tag passes 320 tests and the data checks (validation chapter). The separate clean-machine check was not reported.
 
 ## Remaining before sponsor acceptance
 
-- The release tag after the November 27 code freeze, with the clean-machine check and the tests and checks on the tag.
 - Repository delivery: BankUnited downloads the final tagged release; InfoSec review in progress.
 - Sponsor testing (from November 30) and acceptance.
 

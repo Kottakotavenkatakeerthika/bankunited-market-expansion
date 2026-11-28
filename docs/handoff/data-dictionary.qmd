@@ -4,4 +4,15 @@ title: "Data dictionary"
 
 > **Document status:** This chapter includes the repository's data dictionary, `docs/data_dictionary.md`, when the book is rendered, so it always matches the file every build checks the processed tables against.
 
-{{< include ../data_dictionary.md shift-heading-level-by=1 >}}
+```{=latex}
+% PDF layout only: smaller type and tighter cells for the wide tables, line breaks allowed after
+% underscores in long column names, and the included file's own top heading folded into this chapter.
+\begingroup\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\_}{\textunderscore\allowbreak}%
+\renewcommand{\chapter}[2][]{}%
+```
+
+{{< include ../data_dictionary.md >}}
+
+```{=latex}
+\endgroup
+```
