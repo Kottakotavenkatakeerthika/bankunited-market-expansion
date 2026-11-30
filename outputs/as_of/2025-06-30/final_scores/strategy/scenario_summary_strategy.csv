@@ -1,0 +1,7 @@
+scenario,w_pillar1,w_pillar2,w_pillar3,w_pillar4,min_population,max_miles_to_bankunited,min_miles_to_bankunited,exclude_current_markets,min_industry_share,industry_hhi_missing_sectors,complete_msas,same_as_baseline,rank_corr_vs_baseline,top25_shared_with_baseline,msas_moved_10plus,corr_with_population,charlotte_rank,charlotte_best_rank,charlotte_worst_rank,bankunited_ranked,bankunited_median_rank,top5
+baseline (balanced franchise),25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,1.0,25,0,0.43,19.0,17.0,19.0,11,18.0,Austin; Raleigh; Nashville; Charleston; Phoenix
+ci_led,35.0,25.0,20.0,20.0,250000,0,0,False,0,leave_out,189,False,0.994,25,24,0.43,17.0,17.0,19.0,11,20.0,Austin; Raleigh; Phoenix; Charleston; Nashville
+cre_led,35.0,15.0,20.0,30.0,250000,0,0,False,0,leave_out,189,False,0.986,23,51,0.36,17.0,15.0,18.0,11,21.0,Austin; Raleigh; Charleston; Phoenix; North Port
+deposit_led,20.0,40.0,20.0,20.0,250000,0,0,False,0,leave_out,189,False,0.988,24,57,0.5,17.0,14.0,17.0,11,16.0,Austin; Raleigh; Nashville; Phoenix; Charleston
+adjacency,25.0,25.0,25.0,25.0,250000,500,0,False,0,leave_out,119,False,1.0,21,0,0.47,17.0,15.0,17.0,11,16.0,Austin; Raleigh; Nashville; Charleston; North Port
+emerging_market,25.0,20.0,20.0,35.0,250000,0,0,False,0,leave_out,189,False,0.991,23,31,0.38,15.0,15.0,17.0,11,19.0,Austin; Raleigh; Phoenix; Charleston; Portland

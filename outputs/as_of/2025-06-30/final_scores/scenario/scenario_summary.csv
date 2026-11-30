@@ -1,0 +1,9 @@
+scenario,w_pillar1,w_pillar2,w_pillar3,w_pillar4,min_population,max_miles_to_bankunited,min_miles_to_bankunited,exclude_current_markets,min_industry_share,industry_hhi_missing_sectors,complete_msas,same_as_baseline,rank_corr_vs_baseline,top25_shared_with_baseline,msas_moved_10plus,corr_with_population,charlotte_rank,charlotte_best_rank,charlotte_worst_rank,bankunited_ranked,bankunited_median_rank,top5
+baseline,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,1.0,25,0,0.43,19.0,17.0,19.0,11,18.0,Austin; Raleigh; Nashville; Charleston; Phoenix
+lending_led,35.0,15.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,0.99,23,42,0.38,18.0,17.0,21.0,11,19.0,Austin; Raleigh; Charleston; North Port; Nashville
+no_fill_local_lender,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,172,False,1.0,24,0,0.44,18.0,17.0,18.0,9,17.0,Austin; Raleigh; Nashville; Charleston; Phoenix
+no_industry_hhi,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,0.997,22,11,0.42,19.0,17.0,20.0,11,18.0,Austin; Raleigh; Charleston; Nashville; North Port
+no_local_lender,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,0.994,23,22,0.43,18.0,17.0,19.0,11,19.0,Austin; Raleigh; Nashville; Phoenix; Charleston
+no_scale_metrics,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,0.994,24,17,0.36,22.0,20.0,23.0,11,24.0,Austin; Raleigh; Charleston; Phoenix; Nashville
+pillar3_competition_growth,25.0,25.0,25.0,25.0,250000,0,0,False,0,leave_out,189,False,0.941,19,119,0.34,10.0,10.0,11.0,11,31.0,Phoenix; Fayetteville; Raleigh; Austin; Jacksonville
+pillar3_off,33.3,33.3,0.0,33.3,250000,0,0,False,0,leave_out,189,False,0.96,20,106,0.39,19.0,17.0,20.0,11,28.0,Austin; Raleigh; Fayetteville; Phoenix; Jacksonville
