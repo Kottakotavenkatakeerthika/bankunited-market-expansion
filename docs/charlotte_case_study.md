@@ -15,9 +15,9 @@ The Charlotte Test asks a focused question: **would the market-attractiveness mo
 ranked Charlotte as an attractive expansion market using only information available
 before BankUnited's entry announcement?**
 
-Using `--as-of 2025-06-30`, Charlotte ranked **16th of 175 complete, size-eligible
-metros**, with a score of **88.04/100**. That is a top-9.1% rank position among the
-eligible set; pillar-weight sensitivity moved it between ranks 15 and 18. The cutoff is
+Using `--as-of 2025-06-30`, Charlotte ranked **19th of 189 complete, size-eligible
+metros**, with a score of **88.69/100**. That is a top-10.1% rank position among the
+eligible set; pillar-weight sensitivity moved it between ranks 17 and 19. The cutoff is
 before the July 2025 entry announcement, and the run correctly does not label Charlotte
 as an existing BankUnited market.
 
@@ -40,19 +40,19 @@ pre-entry attractiveness with the model's other eligible U.S. metro areas.
 | Market                  | Charlotte-Concord-Gastonia, NC-SC (CBSA 16740)                                                                                                 |
 | Event                   | BankUnited entry announced July 2025                                                                                                           |
 | Decision date           | June 30, 2025 (`--as-of 2025-06-30`), selected as the last day before the announcement month because the exact announcement day is unconfirmed |
-| Available-data result   | Rank 16 of 175 complete, eligible metros; score 88.04/100                                                                                      |
-| Sensitivity             | Rank 15–18 when one pillar weight moves +/-25%                                                                                                 |
-| Rank position           | 9.1% from the top of the eligible set                                                                                                          |
+| Complete-score result   | Rank 19 of 189 complete, eligible metros; score 88.69/100                                                                                      |
+| Sensitivity             | Rank 17–19 when one pillar weight moves +/-25%                                                                                                |
+| Rank position           | 10.1% from the top of the eligible set                                                                                                        |
 | Comparator sanity check | Miami: #2 of 387 in the early result                                                                                                           |
 | Not a fair entry test   | New York: deposits predate the test period, present since 2015                                                                                 |
 
 This result uses the 2025-06-30 run's complete-score ranks and the configured 250,000
-population floor. The eligible set is therefore not all 387 metros: 175 rankable
-metros are complete on all four pillars and meet the floor. The run has 387 total
-metros; 112 complete metros are below the floor, and other metros lack a complete
-four-pillar score. The result is a retrospective ranking, not evidence that the model
-caused or would have caused the entry decision. It does not by itself assess
-BankUnited-specific fit, execution, profitability, or post-entry performance.
+population floor. The eligible set is therefore not all 387 metros: 189 rankable
+metros are complete on all four pillars and meet the floor. The remaining metros either
+fall below the floor or lack a complete four-pillar score. The result is a retrospective
+ranking, not evidence that the model caused or would have caused the entry decision. It
+does not by itself assess BankUnited-specific fit, execution, profitability, or
+post-entry performance.
 
 Reproducible outputs:
 
@@ -63,11 +63,11 @@ Reproducible outputs:
 Command used:
 
 ```powershell
-python -m src.scoring.run --as-of 2025-06-30 --group strategy
+python -m src.scoring.run --as-of 2025-06-30
 ```
 
 The decision date is settable with `--as-of YYYY-MM-DD`; this run also refreshed the
-strategy scenarios into the same date-specific output tree.
+baseline comparison and strategy scenarios into the same date-specific output tree.
 
 ## Historical comparison
 
@@ -75,7 +75,7 @@ strategy scenarios into the same date-specific output tree.
 | ----------------- | ------------------- | --------------------------: | ----------------------------------- | ------------------------------------------------------ |
 | Atlanta           | April 2022          |                        2021 | Approximately top 10%               | Historical comparison                                  |
 | Dallas-Fort Worth | April 2022          |                        2021 | Approximately top 10%               | Historical comparison                                  |
-| Charlotte         | Announced July 2025 | Data released by 2025-06-30 | #16 of 175 eligible complete metros | First-release-timing back-test; see vintage limitation |
+| Charlotte         | Announced July 2025 | Data released by 2025-06-30 | #19 of 189 eligible complete metros | First-release-timing back-test; see vintage limitation |
 | Miami             | Not an entry case   |          Early-run snapshot | #2 of 387                           | Sanity check only                                      |
 
 The early result shared for this document does not include exact ranks for Atlanta or

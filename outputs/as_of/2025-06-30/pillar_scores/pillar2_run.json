@@ -1,0 +1,56 @@
+{
+  "pillar": "pillar2",
+  "label": "Deposits and treasury",
+  "built_by": "src.scoring.pillar2",
+  "run_date": "2026-11-29",
+  "weights_file": "weights/baseline.toml",
+  "effective_weights": {
+    "deposits_per_capita": 0.125,
+    "deposit_growth": 0.125,
+    "deposits_per_branch": 0.125,
+    "wage_bill": 0.125,
+    "wage_bill_growth": 0.125,
+    "payroll_per_establishment": 0.125,
+    "income_per_capita": 0.125,
+    "income_growth": 0.125
+  },
+  "unweighted_metrics": [
+    "incumbent_nib_share",
+    "incumbent_uninsured_share"
+  ],
+  "weighted_but_not_available": [],
+  "not_available": [],
+  "settings": {
+    "sod_start": 2019,
+    "sod_end": 2024,
+    "call_quarter": "2024-06-30",
+    "qcew_start": 2019,
+    "qcew_end": 2024,
+    "bea_start": 2018,
+    "bea_end": 2023,
+    "cbp_year": 2023,
+    "exclude_home_banking_offices": true,
+    "min_call_coverage": 0.5,
+    "_as_of": {
+      "as_of": "2025-06-30",
+      "latest_year_used": {
+        "sod": 2024,
+        "cbp": 2023,
+        "qcew": 2024,
+        "laus": 2024,
+        "bea_income": 2023,
+        "bea_gdp": 2023,
+        "pep": 2024,
+        "pep_migration": 2024,
+        "call_june": 2024
+      },
+      "windows_shortened": [
+        "pillar4 unemployment volatility: 2014\u20132023 shortened to 2015\u20132023 (data start in 2015)"
+      ],
+      "note": "Years released by the date and held in data/processed; values are the latest vintage."
+    }
+  },
+  "metros": 387,
+  "complete_msas": 382,
+  "note": "For reading only. The final score rebuilds pillars from the metric builders and weights files."
+}

@@ -1,0 +1,51 @@
+{
+  "pillar": "pillar4",
+  "label": "Market quality and durability",
+  "built_by": "src.scoring.pillar4",
+  "run_date": "2026-11-29",
+  "weights_file": "weights/baseline.toml",
+  "effective_weights": {
+    "gdp_growth": 0.125,
+    "gdp_volatility": 0.125,
+    "unemployment_level": 0.125,
+    "unemployment_volatility": 0.125,
+    "industry_hhi": 0.125,
+    "establishment_growth": 0.125,
+    "population_growth": 0.125,
+    "net_migration_rate": 0.125
+  },
+  "unweighted_metrics": [],
+  "weighted_but_not_available": [],
+  "not_available": [],
+  "settings": {
+    "end_year": 2023,
+    "growth_start": 2018,
+    "gdp_volatility_start": 2015,
+    "unemployment_start": 2015,
+    "cbp_start": 2018,
+    "cbp_end": 2023,
+    "industry_year": 2023,
+    "migration_year": "2023",
+    "_as_of": {
+      "as_of": "2025-06-30",
+      "latest_year_used": {
+        "sod": 2024,
+        "cbp": 2023,
+        "qcew": 2024,
+        "laus": 2024,
+        "bea_income": 2023,
+        "bea_gdp": 2023,
+        "pep": 2024,
+        "pep_migration": 2024,
+        "call_june": 2024
+      },
+      "windows_shortened": [
+        "pillar4 unemployment volatility: 2014\u20132023 shortened to 2015\u20132023 (data start in 2015)"
+      ],
+      "note": "Years released by the date and held in data/processed; values are the latest vintage."
+    }
+  },
+  "metros": 387,
+  "complete_msas": 382,
+  "note": "For reading only. The final score rebuilds pillars from the metric builders and weights files."
+}
