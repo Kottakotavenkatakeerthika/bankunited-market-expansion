@@ -66,7 +66,7 @@ To look at a pillar, open its report in `notebooks/` and run all cells.
 | `outputs/pillar_scores/` | Pillar files and the metric catalog (written by each run) | nothing |
 | `outputs/final_scores/` | The baseline final score (written by each run) | nothing |
 | `outputs/final_scores/strategy/`, `scenario/` | Each strategy and sensitivity scenario, and that group's comparison tables | nothing |
-| `outputs/as_of/<date>/` | Point-in-time runs, same layout (written by `--as-of`; not committed) | nothing |
+| `outputs/as_of/<date>/` | Point-in-time runs, same layout (written by `--as-of`; not committed, except `2025-06-30/`, the Charlotte back-test linked from `docs/charlotte_case_study.md`) | nothing |
 
 **Rule of thumb:** *how a metric is built* lives in the pillar script and `config/settings.toml`; *how much it
 counts* lives in the weights files. A metric with weight 0 is still built and shown everywhere, just not

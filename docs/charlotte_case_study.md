@@ -23,7 +23,7 @@ as an existing BankUnited market.
 
 The earlier Atlanta and Dallas-Fort Worth comparisons (April 2022 entry, 2021 analysis)
 were described as approximately top-decile signals; their exact historical ranks have
-not been rerun here. Miami's #2-of-387 result remains an early-run sanity check, not an
+not been rerun here. Miami's #28-of-189 result in this run is a sanity check, not an
 entry case.
 
 New York is excluded from this test. BankUnited has had deposits there since 2015, so it
@@ -32,27 +32,29 @@ does not represent a clean new-market entry.
 ## Charlotte case study
 
 Charlotte-Concord-Gastonia, NC-SC (CBSA **16740**) is the pilot market. BankUnited
-announced its Charlotte entry in **July 2025**. The intended test compares the market's
+announced its Charlotte entry on **July 17, 2025**. The intended test compares the market's
 pre-entry attractiveness with the model's other eligible U.S. metro areas.
 
-| Item                    | Case definition                                                                                                                                |
-| ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- |
-| Market                  | Charlotte-Concord-Gastonia, NC-SC (CBSA 16740)                                                                                                 |
-| Event                   | BankUnited entry announced July 2025                                                                                                           |
-| Decision date           | June 30, 2025 (`--as-of 2025-06-30`), selected as the last day before the announcement month because the exact announcement day is unconfirmed |
-| Complete-score result   | Rank 19 of 189 complete, eligible metros; score 88.69/100                                                                                      |
-| Sensitivity             | Rank 17–19 when one pillar weight moves +/-25%                                                                                                |
-| Rank position           | 10.1% from the top of the eligible set                                                                                                        |
-| Comparator sanity check | Miami: #2 of 387 in the early result                                                                                                           |
-| Not a fair entry test   | New York: deposits predate the test period, present since 2015                                                                                 |
+| Item                    | Case definition                                                                              |
+| ----------------------- | -------------------------------------------------------------------------------------------- |
+| Market                  | Charlotte-Concord-Gastonia, NC-SC (CBSA 16740)                                               |
+| Event                   | BankUnited announced its Charlotte entry on July 17, 2025                                    |
+| Decision date           | June 30, 2025 (`--as-of 2025-06-30`), selected as the last day before the announcement month |
+| Complete-score result   | Rank 19 of 189 complete, eligible metros; score 88.69/100                                    |
+| Sensitivity             | Rank 17–19 when one pillar weight moves +/-25%                                               |
+| Rank position           | 10.1% from the top of the eligible set                                                       |
+| Comparator sanity check | Miami: #28 of 189 in this run                                                                |
+| Not a fair entry test   | New York: deposits predate the test period, present since 2015                               |
 
 This result uses the 2025-06-30 run's complete-score ranks and the configured 250,000
-population floor. The eligible set is therefore not all 387 metros: 189 rankable
-metros are complete on all four pillars and meet the floor. The remaining metros either
-fall below the floor or lack a complete four-pillar score. The result is a retrospective
-ranking, not evidence that the model caused or would have caused the entry decision. It
-does not by itself assess BankUnited-specific fit, execution, profitability, or
-post-entry performance.
+population floor. Of 387 metros, 381 have complete scores on all four pillars; 192 of
+those are below the floor, leaving 189 ranked. The remaining six have incomplete data:
+five Connecticut metros above the floor and Eagle Pass, Texas, below it. The run shortens
+the unemployment-volatility window to 2015–2023 because data start in 2015. Pillar 1
+fills local C&I and CRE growth at the 50th percentile for 61 metros; Charlotte is not one
+of them. This is a retrospective ranking, not evidence that the model caused or would
+have caused the entry decision. It does not by itself assess BankUnited-specific fit,
+execution, profitability, or post-entry performance.
 
 Reproducible outputs:
 
@@ -66,17 +68,21 @@ Command used:
 python -m src.scoring.run --as-of 2025-06-30
 ```
 
-The decision date is settable with `--as-of YYYY-MM-DD`; this run also refreshed the
-baseline comparison and strategy scenarios into the same date-specific output tree.
+The decision date is settable with `--as-of YYYY-MM-DD`; this run also wrote sensitivity
+scenarios (`scenario/`) and strategy scenarios (`strategy/`) into the same date-specific
+output tree. It ran on November 29, 2026, against `main` at
+[cd54b59](https://github.com/Kottakotavenkatakeerthika/bankunited-market-expansion/commit/cd54b59db72de9060479904abe884dcff90c93f1),
+whose code and data match the final release
+[integrated-v1.0 (cad2afe)](https://github.com/Kottakotavenkatakeerthika/bankunited-market-expansion/commit/cad2afe4afee21410dc930e61ff80e5fa7ddef2c).
 
 ## Historical comparison
 
-| Market            | Entry timing        |        Back-test data basis | Rank signal                         | Interpretation                                         |
-| ----------------- | ------------------- | --------------------------: | ----------------------------------- | ------------------------------------------------------ |
-| Atlanta           | April 2022          |                        2021 | Approximately top 10%               | Historical comparison                                  |
-| Dallas-Fort Worth | April 2022          |                        2021 | Approximately top 10%               | Historical comparison                                  |
-| Charlotte         | Announced July 2025 | Data released by 2025-06-30 | #19 of 189 eligible complete metros | First-release-timing back-test; see vintage limitation |
-| Miami             | Not an entry case   |          Early-run snapshot | #2 of 387                           | Sanity check only                                      |
+| Market            | Entry timing            |        Back-test data basis | Rank signal                         | Interpretation                                         |
+| ----------------- | ----------------------- | --------------------------: | ----------------------------------- | ------------------------------------------------------ |
+| Atlanta           | April 2022              |                        2021 | Approximately top 10%               | Historical comparison                                  |
+| Dallas-Fort Worth | April 2022              |                        2021 | Approximately top 10%               | Historical comparison                                  |
+| Charlotte         | Announced July 17, 2025 | Data released by 2025-06-30 | #19 of 189 eligible complete metros | First-release-timing back-test; see vintage limitation |
+| Miami             | Not an entry case       | Data released by 2025-06-30 | #28 of 189                          | Sanity check only                                      |
 
 The early result shared for this document does not include exact ranks for Atlanta or
 Dallas-Fort Worth. Do not infer or publish exact positions from their top-decile
@@ -88,9 +94,9 @@ description.
 
 The back-test uses a date-valued **decision date** (not just a data year). It determines
 what evidence was knowable when the decision was made. The scoring runner accepts a
-user-settable date with `--as-of YYYY-MM-DD`. The actual announcement day in July 2025
-has not been confirmed, so this run uses June 30, 2025, the last day before the
-announcement month, as a conservative pre-entry cutoff.
+user-settable date with `--as-of YYYY-MM-DD`. BankUnited announced its Charlotte entry
+on July 17, 2025, so this run uses June 30, 2025, the final day before the announcement
+month, as a conservative pre-entry cutoff.
 
 For each selected decision date `D`:
 
@@ -116,21 +122,22 @@ For each selected decision date `D`:
 
 The initial release dates explain which 2024 source years were available at this cutoff:
 
-| Source/year input                   | First release date | Available by July 2025? |
-| ----------------------------------- | -----------------: | ----------------------- |
-| BLS county unemployment (`laucnty`) |         2025-04-29 | Yes                     |
-| QCEW annual by area                 |         2025-06-04 | Yes                     |
-| FRED Charlotte unemployment         |         2025-02-05 | Yes                     |
-| Census population estimates         |         2025-03-13 | Yes                     |
-| FDIC Summary of Deposits            |         2024-09-20 | Yes                     |
-| BEA county GDP                      |         2026-02-05 | No                      |
-| BEA personal income                 |         2026-02-05 | No                      |
-| CRA aggregate data                  |         2025-11-13 | No                      |
-| Bank CRA data                       |         2025-11-13 | No                      |
+| Source/year input                   | First release date | Available by June 30, 2025? |
+| ----------------------------------- | -----------------: | --------------------------- |
+| BLS county unemployment (`laucnty`) |         2025-04-29 | Yes                         |
+| QCEW annual by area                 |         2025-06-04 | Yes                         |
+| Census population estimates         |         2025-03-13 | Yes                         |
+| FDIC Summary of Deposits            |         2024-09-20 | Yes                         |
+| BEA county GDP                      |         2026-02-05 | No                          |
+| BEA personal income                 |         2026-02-05 | No                          |
+| CRA aggregate data                  |         2025-11-13 | No                          |
+| Bank CRA data                       |         2025-11-13 | No                          |
 
-At the June 30 cutoff, the run uses 2024 SOD, QCEW, unemployment, and PEP data, but
-2023 BEA GDP and personal income, 2023 CBP, and June 2024 Call Reports. The 2024 SOD
-release date shown above is September 2024, so it was available by June 2025.
+At the June 30 cutoff, the run uses 2024 SOD and QCEW, June 2024 Call Reports, 2023
+CBP, and 2023 BEA GDP and personal income. Pillar 4 ends every measure at 2023, the
+latest BEA GDP year, so its unemployment, population growth, and migration measures use
+2023 even though the 2024 figures were out. 2024 population appears
+only in deposits per capita; the 250,000 size floor uses 2023 population.
 
 The release ledger supplies first-release timing, while modeling tables contain the
 latest revised values. Therefore, this protocol is a **first-release-timing back-test**,
@@ -149,7 +156,7 @@ For Charlotte and each comparison market, save and present:
 
 For the top-decile claim, report the exact rank and the number of metros eligible for
 that same rank calculation. For example, “top 10%” is not adequately specified without
-the denominator and completeness rule. Keep the Miami #2-of-387 result labeled as a
+the denominator and completeness rule. Keep the Miami #28-of-189 result labeled as a
 sanity check, not as evidence about entry selection.
 
 ## Demo readiness and acceptance criteria
@@ -160,7 +167,7 @@ overwrite current scores. The run report records the selected date and latest el
 data years. The Charlotte result above is therefore an executed first-release-timing
 back-test, not just the earlier 2024 snapshot.
 
-The November 20, 2026 demo is ready to call the Charlotte Test reproducible when:
+The Charlotte Test is reproducible when:
 
 1. The user can set the decision date using `--as-of YYYY-MM-DD`.
 2. The date gates source-year inputs using the release ledger before pillar metrics and
@@ -171,7 +178,7 @@ The November 20, 2026 demo is ready to call the Charlotte Test reproducible when
    the applicable data-availability disclosure.
 5. Re-running with the same date, weights, and data produces the same result.
 
-The date-controlled run is reproducible with the command above. It remains a
-first-release-timing test: processed tables contain the latest revised values, not the
-exact vintage published on June 30, 2025. Confirm the announcement day before using a
-different cutoff as the precise decision date.
+The date-controlled run is reproducible with the command above. The June 30 cutoff
+predates the confirmed July 17 announcement. It remains a first-release-timing test:
+processed tables contain the latest revised values, not the exact vintage published on
+June 30, 2025.

@@ -26,5 +26,8 @@ __pycache__/
 !outputs/sensitivity/*.csv
 # Executed notebook copies: not tracked
 outputs/executed/
-# Point-in-time (--as-of) runs: regenerate them, don't commit them
-outputs/as_of/
+# Point-in-time (--as-of) runs: regenerate them, except the June 30, 2025
+# Charlotte back-test linked from docs/charlotte_case_study.md
+outputs/as_of/*
+!outputs/as_of/2025-06-30/
+!outputs/as_of/2025-06-30/**/*.csv
