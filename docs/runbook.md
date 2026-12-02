@@ -2,7 +2,7 @@
 
 How to run, refresh, check and maintain the BankUnited market expansion data pipeline and scores (plan task T68). Written for whoever runs it at BankUnited after the handoff, and for the pod until then.
 
-**Status:** final, reviewed November 24–26, 2026 by Bhavana Vasireddy (sections 2, 4, 6 and 7), Akayiah Bell (section 10) and Matt D'Allaird (section 5). Written against **data-v0.7** (main at `4597975`, November 23, 2026): seven processed tables, 320 tests, and checks at 198 passed, 0 failed, 18 warnings. Owner: Austin Edwards, with Bhavana Vasireddy and Venkata Keerthika Kottakota.
+**Status:** final, reviewed November 24–26, 2026 by Bhavana Vasireddy (sections 2, 4, 6 and 7), Akayiah Bell (section 10) and Matt D'Allaird (section 5). Written against **data-v0.7** (data commit `4597975`, November 23, 2026) and current for the final release **integrated-v1.0** (commit `cad2afe`, November 27): seven processed tables, 320 tests, and checks at 198 passed, 0 failed, 18 warnings. Owner: Austin Edwards, with Bhavana Vasireddy and Venkata Keerthika Kottakota.
 
 This runbook gives the order of operations and what to do when something goes wrong. The details it points to:
 
@@ -39,7 +39,7 @@ The seven tables at data-v0.7:
 
 ## 2. Setting up a machine
 
-1. **Get the code.** BankUnited receives it as a ZIP of the repository: the pod sends it to Elliot Leibowitz and BankUnited InfoSec on November 30, 2026, and InfoSec scans it (plan blocker B2, now closed). A ZIP has no git history. Put the folder under version control before the first run, so you can see what a run changed and undo it:
+1. **Get the code.** BankUnited downloads the final tagged release, `integrated-v1.0`, from the repository's [GitHub release page](https://github.com/Kottakotavenkatakeerthika/bankunited-market-expansion/releases/tag/integrated-v1.0): under Assets, choose Source code (zip). BankUnited InfoSec reviews the download before internal use. A ZIP has no git history. Put the folder under version control before the first run, so you can see what a run changed and undo it:
 
    ```bash
    git init
@@ -244,7 +244,7 @@ These come from what the public sources publish. The gaps stay visible instead o
 | Documentation | Varun Sawant |
 | Project manager | Akayiah Bell |
 
-**After the handoff:** BankUnited's owners for the pipeline and this runbook are Elliot Leibowitz and Amandeep Kohli. The repository ZIP also goes to BankUnited InfoSec (section 2).
+**After the handoff:** BankUnited's owners for the pipeline and this runbook are Elliot Leibowitz and Amandeep Kohli. BankUnited InfoSec reviews the downloaded release before internal use (section 2).
 
 **The sources:**
 

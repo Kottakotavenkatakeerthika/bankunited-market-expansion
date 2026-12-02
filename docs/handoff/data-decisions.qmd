@@ -165,7 +165,7 @@ Source: How Our Data Works, November 16, data-v0.6, commit 231281b, with Novembe
 **Limitation:** An office with no deposits or few CRA loans doesn't show: the Atlanta corporate banking office, opened April 2022, isn't in SOD through June 2024.
 
 
-# ML and scoring decisions
+## ML and scoring decisions
 
 ## M1 Balanced pillar weights
 
@@ -285,4 +285,4 @@ Source: How Our Data Works, November 16, data-v0.6, commit 231281b, with Novembe
 
 **Alternatives:** Alternative weights and removals
 
-**Impact / limitation:** Austin reran both tests and checks. Matt D’Allaird’s final scoring v0.5 sensitivity analysis, confirmed November 25, retained 23–25 of the original top 25 markets when individual measures were removed. Similarity ranged from 0.989 to 0.999; the largest single-measure movement was 26 places (middle-market growth), and the maximum movement under ±25% weight changes was 13 places. Repository drop-measure scenarios are separate: 23–24 on main and 22–24 on the v0.5 branch (Austin, November 24).
+**Impact / limitation:** Austin reran both tests and checks. Matt D’Allaird’s final scoring v0.5 sensitivity analysis, confirmed November 25, retained 23–25 of the original top 25 markets when individual measures were removed. Similarity ranged from 0.989 to 0.999; the largest single-measure movement was 26 places (middle-market growth), and the maximum movement under ±25% weight changes was 13 places. Repository drop-measure scenarios are separate: on the final release, the three that remove measures (`no_industry_hhi`, `no_local_lender` and `no_scale_metrics`) keep 22–24 of the top 25 (`outputs/final_scores/scenario/scenario_summary.csv`).
