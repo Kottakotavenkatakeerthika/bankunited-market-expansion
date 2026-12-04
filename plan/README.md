@@ -3,6 +3,8 @@
 The Excel Implementation Plan is **generated from this repo's issues**. Never edit the Excel file;
 edit the issue, and the next build picks it up.
 
+For the final handoff, the PM's dated files in `plan/archive/` are the authoritative final record; the issue-built latest file may lag behind them.
+
 | To change... | Do this in GitHub |
 | --- | --- |
 | % complete, owner, dates, evidence, notes | Open the issue → ⋯ → Edit → change the value in the **Plan fields** table → Save |
