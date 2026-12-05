@@ -2,13 +2,13 @@
 
 Interactive Power BI dashboard for the BankUnited market-expansion project (DSBA 6390 Project Practicum, UNC Charlotte). It ranks U.S. metropolitan areas on **Market Attractiveness** for a commercial-first bank like BankUnited, and shows how every score is built from public data.
 
-**Status:** v1.0, the final release for the BankUnited handoff (November 2026), on scoring v0.5 (PR #140, merged to `main`) and data-v0.7. Market Attractiveness score with filters for population, distance and industry fit; a combined Fit score is not built.
+**Status:** v1.1 (December 2026), updating the v1.0 handoff release, on scoring v0.5 (PR #140, merged to `main`) and data-v0.7. Market Attractiveness score with filters for population, distance and industry fit; a combined Fit score is not built.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `BankUnited_Market_Opportunity_Engine_v1.0.pbix` | The Power BI report with its data. Open in Power BI Desktop. |
+| `BankUnited_Market_Opportunity_Engine_v1.1.pbix` | The Power BI report with its data. Open in Power BI Desktop. |
 | `README.md` | This file. |
 
 ## Objectives
@@ -90,7 +90,7 @@ Deposits exclude bookings at main offices and home-banking offices, so headquart
 ## How to open
 
 1. Install Power BI Desktop (Windows, free).
-2. Download BankUnited_Market_Opportunity_Engine_v1.0.pbix and open it. The data is included, so no data connection is needed. The Map page needs internet and a Power BI sign-in (it uses Azure Maps); every other page works without signing in. The file opens at the baseline: pillar weights 25 each, population minimum 250,000, all other filters off.
+2. Download BankUnited_Market_Opportunity_Engine_v1.1.pbix and open it. The data is included, so no data connection is needed. The Map page needs internet and a Power BI sign-in (it uses Azure Maps); every other page works without signing in. The file opens at the baseline: pillar weights 25 each, population minimum 250,000, all other filters off.
 3. Start on the Overview page and use the navigation bar at the top (in Power BI Desktop, hold Ctrl and click). Pick a metro in any "Selected metro" dropdown (type to search) and the other pages follow. Change pillar weights on Overview (they also update the Map and Filters) and the filters on the Filters page (they also update Overview, the Map and Rank by Measure). Market Profile, Compare, the pillar pages and Scenarios show the official baseline.
 4. To reset, set all four weights to 25 and the Filters page back to its defaults, or close the file without saving and reopen it.
 
