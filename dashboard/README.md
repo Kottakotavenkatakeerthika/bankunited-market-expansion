@@ -2,13 +2,13 @@
 
 Interactive Power BI dashboard for the BankUnited market-expansion project (DSBA 6390 Project Practicum, UNC Charlotte). It ranks U.S. metropolitan areas on **Market Attractiveness** for a commercial-first bank like BankUnited, and shows how every score is built from public data.
 
-**Status:** v1.0, the final release for the BankUnited handoff (November 2026), on scoring v0.5 (PR #140, merged to `main`) and data-v0.7. Market Attractiveness score with filters for population, distance and industry fit; a combined Fit score is not built.
+**Status:** v1.1 (December 2026), updating the v1.0 handoff release, on scoring v0.5 (PR #140, merged to `main`) and data-v0.7. Market Attractiveness score with filters for population, distance and industry fit; a combined Fit score is not built. v1.1 hides the grey (unranked) dots on the Map, re-centers it and opens on Overview; data and scores are unchanged from v1.0.
 
 ## Files
 
 | File | What it is |
 | --- | --- |
-| `BankUnited_Market_Opportunity_Engine_v1.0.pbix` | The Power BI report with its data. Open in Power BI Desktop. |
+| `BankUnited_Market_Opportunity_Engine_v1.1.pbix` | The Power BI report with its data. Open in Power BI Desktop. |
 | `README.md` | This file. |
 
 ## Objectives
@@ -59,7 +59,7 @@ Deposits exclude bookings at main offices and home-banking offices, so headquart
 | Page | What it shows |
 | --- | --- |
 | Overview | Full ranking with green-to-red colors, the selected metro's rank, score and scenario range, BankUnited's markets, the filters in use, and pillar-weight sliders (0–100) that re-rank metros live. The weights entered are rescaled to 100%: the header shows their total, and four cards show each pillar's share of the score. |
-| Map | Every metro on an Azure Map (needs internet): color = score, size = population, BankUnited's markets in navy; click a metro for its details. |
+| Map | Metros on an Azure Map (needs internet): color = score, size = population, BankUnited's markets in navy; the grey dots for metros not ranked with the current filters, or with incomplete data, are hidden. Click a metro for its details. |
 | Market Profile | For any metro: score, rank, scenario range, distance to BankUnited, industry-fit jobs, how the score adds up, all 27 measures, strongest and weakest measures. Metros with partial data are labeled "Partial data" and are not ranked. |
 | Compare | Two or more metros side by side: rank, score, pillar percentiles, distance, industry-fit jobs (% and percentile) and all 27 measures. |
 | Rank by Measure | All metros ranked on any one of the 27 measures, with BankUnited's markets. The rank counts metros that pass the current filters and have data for that measure (at the defaults, the 190 ranked plus the 5 Connecticut metros); percentiles compare all metros of every size. |
@@ -90,7 +90,7 @@ Deposits exclude bookings at main offices and home-banking offices, so headquart
 ## How to open
 
 1. Install Power BI Desktop (Windows, free).
-2. Download BankUnited_Market_Opportunity_Engine_v1.0.pbix and open it. The data is included, so no data connection is needed. The Map page needs internet and a Power BI sign-in (it uses Azure Maps); every other page works without signing in. The file opens at the baseline: pillar weights 25 each, population minimum 250,000, all other filters off.
+2. Download BankUnited_Market_Opportunity_Engine_v1.1.pbix and open it. The data is included, so no data connection is needed. The Map page needs internet and a Power BI sign-in (it uses Azure Maps); every other page works without signing in. The file opens at the baseline: pillar weights 25 each, population minimum 250,000, all other filters off.
 3. Start on the Overview page and use the navigation bar at the top (in Power BI Desktop, hold Ctrl and click). Pick a metro in any "Selected metro" dropdown (type to search) and the other pages follow. Change pillar weights on Overview (they also update the Map and Filters) and the filters on the Filters page (they also update Overview, the Map and Rank by Measure). Market Profile, Compare, the pillar pages and Scenarios show the official baseline.
 4. To reset, set all four weights to 25 and the Filters page back to its defaults, or close the file without saving and reopen it.
 
