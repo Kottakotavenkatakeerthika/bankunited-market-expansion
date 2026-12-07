@@ -3,6 +3,8 @@
 The Excel Implementation Plan is **generated from this repo's issues**. Never edit the Excel file;
 edit the issue, and the next build picks it up.
 
+For the final handoff, the PM's plan, `plan/archive/BankUnited_Implementation_Plan_12-06_PM.xlsx`, is the authoritative final record; the other dated files in `plan/archive/` and the latest file are built from issues and may lag behind it.
+
 | To change... | Do this in GitHub |
 | --- | --- |
 | % complete, owner, dates, evidence, notes | Open the issue → ⋯ → Edit → change the value in the **Plan fields** table → Save |
